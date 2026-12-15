@@ -1,0 +1,13 @@
+{
+"name": "trade-contract-v01",
+"version": "0.1.0",
+"description": "VU Bloku grandiniu technologijos - 4 praktine uzduotis v0.1",
+"private": true,
+"scripts": {
+"test": "hardhat test",
+"compile": "hardhat compile",
+"node": "hardhat node",
+"deploy": "hardhat run deploy.js --network localhost" },
+"devDependencies": {
+"@nomicfoundation/hardhat-toolbox": "^5.0.0",
+"hardhat": "^2.22.0" } }
