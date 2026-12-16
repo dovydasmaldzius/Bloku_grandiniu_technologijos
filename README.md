@@ -24,36 +24,64 @@ Sukurti papildomi failai: app.js, index.html, style.css
 
 Transakcijos eiga (pagal užduotį):
 
-Pardavėjas: Account #0
-Kurjeris: Account #2
-Pirkėjas: Account #3 *(kaskart pakeičiamas, siekiant užkirsti kelią nonce nesutapimui)
+Pardavėjas: Account #0 ( - Rabby paskyroje pažymėtas kaip Private key 2)
+Kurjeris: Account #2 ( - Rabby paskyroje pažymėtas kaip Private key 4)
+Pirkėjas: Account #3 ( - Rabby paskyroje pažymėtas kaip Private key 3)
+
+Pastaba: siekiant užkirsti kelią nonce nesutapimui kartais Rabby nustatymuose buvo vykdoma "Clear Pending Locally", kad transakcija "neužsikirstų" dėl nonce.
+
 <img width="500" height="735" alt="image" src="https://github.com/user-attachments/assets/71b1c72e-c2c5-49e5-bc2f-0374c69f2b71" />
 
 Čia kaip atrodo sutarties pasirašymas (visiems trims vaidmenims):
+
 <img width="487" height="961" alt="image" src="https://github.com/user-attachments/assets/8b98c03f-daf7-4104-8054-c7d924833d8d" />
+
 <img width="472" height="180" alt="image" src="https://github.com/user-attachments/assets/d98233ff-0af7-410b-b255-99389a4409a9" />
 
 
 Vykdymo eiga:
 
 Į DApp įkeliamas sutarties adresas bei spaudžiama "Įkelti".
+
 <img width="1071" height="622" alt="image" src="https://github.com/user-attachments/assets/f7adc6f6-1404-4e6b-88b7-bba133c94561" />
 
-Prie Rabby prisijungia pirkėjas, spaudžia "pirkti", patvirtinęs užsakymą gali jį atšaukti:
+1) Prie Rabby prisijungia pirkėjas (Account #3), spaudžia "pirkti", patvirtinęs užsakymą gali jį atšaukti:
+ 
 <img width="1027" height="157" alt="image" src="https://github.com/user-attachments/assets/7d914c93-165c-411c-8b07-53ba04a81b2b" />
+
 <img width="1028" height="167" alt="image" src="https://github.com/user-attachments/assets/500b07aa-608a-445f-806e-1a062d4bde6e" />
 
-Prie Rabby prisijungia pardavėjas, spaudžia "patvirtinti"
+2) Prie Rabby prisijungia pardavėjas (Account #0), spaudžia "patvirtinti"
+   
 <img width="1020" height="150" alt="image" src="https://github.com/user-attachments/assets/862ae143-5dcc-4f40-bb25-b005ae4d1aaf" />
 
+3) Patvirtinus pardavėjas (Account #0) įveda kurjerio adresą (ne privatų raktą) bei spaudžia "Paskirti"
 
+<img width="1020" height="155" alt="image" src="https://github.com/user-attachments/assets/2e45e1a6-b6e4-4757-b635-6bf915e93d68" /> 
 
+<img width="1032" height="485" alt="image" src="https://github.com/user-attachments/assets/392b50ec-dd2b-40df-948b-0b0cf3d1c7d9" />
 
+4) Prie Rabby prisijungia kurjeris (Account #2), spaudžia mygtuką "Pažymėti pristatymą"
+
+<img width="1031" height="160" alt="image" src="https://github.com/user-attachments/assets/91b1ccc8-25d1-46ff-b85a-a1f9dfd6316d" />
+
+5) Prie Rabby prisijungia pirkėjas (Account #3), spaudžia "Patvirtinti gavimą"
+
+<img width="1022" height="160" alt="image" src="https://github.com/user-attachments/assets/a9842c4c-4882-4d17-a182-f2b24c90cead" />
+
+6) Prie Rabby prisijungia pardavėjas (Account #0), spaudžia "Atsiimti"
+
+<img width="1032" height="155" alt="image" src="https://github.com/user-attachments/assets/fe5ae11c-7b35-4df5-bc1b-7d551334449f" />
+
+7) Galutinė transakcijos būsena:
+
+<img width="1087" height="620" alt="image" src="https://github.com/user-attachments/assets/d00908ef-d316-48ce-b70e-81b53ee347bd" />
 
 
 
 
 v0.2 užduoties naudotojo sąsajos prototipas:
+
 <img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
 
 v0.3:
