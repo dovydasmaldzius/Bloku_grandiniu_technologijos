@@ -14,6 +14,8 @@ v0.3:
 
 V0.1 užduotis: Tikslas: 
 
+<img width="570" height="282" alt="image" src="https://github.com/user-attachments/assets/4145dc91-6eba-457a-8cda-1d66316dd652" />
+
 Sukurti failai: (kiti failai buvo automatiškai sugeneruoti).
 
 v0.2 užduotis: Tikslas: 
@@ -105,3 +107,5 @@ v0.2 užduoties naudotojo sąsajos prototipas:
 v0.3:
 
 Papildoma užduotis ():
+
+Reikiamos komandos terminale: .\node_modules\.bin\hardhat.cmd compile; 
