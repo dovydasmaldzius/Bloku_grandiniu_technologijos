@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prekės užsakymas | Sepolia DApp</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="page">
+<header class="topbar">
+<div>
+<p class="eyebrow">Viešasis Ethereum testinis tinklas — Sepolia</p>
+<h1>Prekės užsakymas</h1>
+</div>
+<button id="connectButton" class="button button-primary">Prijungti piniginę</button>
+</header>
+<section class="panel connection-panel">
+<div class="connection-item">
+<span class="label">Paskyra</span>
+<strong id="accountValue">Neprisijungta</strong>
+</div>
+<div class="connection-item">
+<span class="label">Tinklas</span>
+<strong id="networkValue">Nežinomas</strong>
+</div>
+<div class="connection-item contract-entry">
+<label class="label" for="contractAddress">Sepolia sutarties adresas</label>
+<div class="inline-form">
+<input id="contractAddress" type="text" placeholder="0x..." autocomplete="off">
+<button id="loadContractButton" class="button button-secondary">Įkelti</button>
+</div>
+</div>
+</section>
+<div id="notice" class="notice" role="status" aria-live="polite">
+Prisijunkite prie Sepolia ir įveskite įdiegtos sutarties adresą.
+</div>
+<section class="panel order-panel">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Sutarties duomenys</p>
+<h2>Užsakymo būsena</h2>
+</div>
+<button id="refreshButton" class="button button-secondary" disabled>Atnaujinti</button>
+</div>
+<div class="order-grid">
+<div class="data-card"><span class="label">Prekė</span><strong id="productValue">—</strong></div>
+<div class="data-card"><span class="label">Kaina</span><strong id="priceValue">—</strong></div>
+<div class="data-card"><span class="label">Būsena</span><strong id="stateValue">—</strong></div>
+<div class="data-card"><span class="label">Sutarties likutis</span><strong id="balanceValue">—</strong></div>
+<div class="data-card"><span class="label">Pardavėjas</span><strong id="sellerValue">—</strong></div>
+<div class="data-card"><span class="label">Pirkėjas</span><strong id="buyerValue">—</strong></div>
+<div class="data-card"><span class="label">Kurjeris</span><strong id="courierValue">—</strong></div>
+<div class="data-card"><span class="label">Mokėjimas išmokėtas</span><strong id="releasedValue">—</strong></div>
+</div>
+</section>
+<section class="panel actions-panel">
+<p class="eyebrow">Pagal prisijungusią paskyrą</p>
+<h2>Galimi veiksmai</h2>
+<div id="actions" class="actions-list">
+<p class="muted">Prisijunkite ir įkelkite Sepolia sutartį, kad matytumėte galimus veiksmus.</p>
+</div>
+</section>
+<footer>
+Naudojamas Sepolia testinis ETH, neturintis piniginės vertės. ABI įkeliama iš vietinio Hardhat artefakto.
+</footer>
+</main>
+<script src="../node_modules/ethers/dist/ethers.umd.min.js"></script>
+<script src="./sepolia-app.js"></script>
+</body>
+</html>
