@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f3">
+<title>Prekės užsakymas | DApp</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="page">
+<header class="topbar">
+<a class="brand" href="#" aria-label="Prekės užsakymo pradžia">
+<span class="brand-mark" aria-hidden="true">
+<svg viewBox="0 0 32 32" focusable="false">
+<path d="M16 2.5 7.3 16.9 16 22l8.7-5.1L16 2.5Z" fill="currentColor"/>
+<path d="m16 29.5 8.7-10.9L16 23.7l-8.7-5.1L16 29.5Z" fill="currentColor" opacity=".58"/>
+</svg>
+</span>
+<span class="brand-copy">
+<span class="brand-name">Trade<span>Chain</span></span>
+<span class="brand-caption">Išmanusis užsakymas</span>
+</span>
+</a>
+<nav class="quick-nav" aria-label="Puslapio skiltys">
+<a href="#order">Užsakymas</a>
+<a href="#actions-panel">Veiksmai</a>
+</nav>
+<button id="connectButton" class="button button-primary">Prisijungti su Rabby</button>
+</header>
+<section class="intro" aria-labelledby="pageTitle">
+<div>
+<p class="eyebrow"><span class="live-dot"></span> Vietinis Ethereum tinklas</p>
+<h1 id="pageTitle">Prekės užsakymas</h1>
+<p class="intro-copy">Sekite užsakymo eigą ir saugiai atlikite veiksmus pagal savo vaidmenį.</p>
+</div>
+<div class="network-chip">
+<span class="network-chip-icon" aria-hidden="true">Ξ</span>
+<span>Hardhat <strong>31337</strong></span>
+</div>
+</section>
+<section class="panel connection-panel" aria-label="Piniginės ir sutarties ryšys">
+<div class="connection-item account-item">
+<span class="label">Piniginė</span>
+<strong id="accountValue">Neprisijungta</strong>
+</div>
+<div class="connection-item network-item">
+<span class="label">Tinklas</span>
+<strong id="networkValue">Nežinomas</strong>
+</div>
+<div class="connection-item contract-entry">
+<label class="label" for="contractAddress">Sutarties adresas</label>
+<div class="inline-form">
+<input id="contractAddress" type="text" placeholder="0x... įklijuokite sutarties adresą" autocomplete="off" spellcheck="false">
+<button id="loadContractButton" class="button button-secondary">Įkelti sutartį</button>
+</div>
+</div>
+</section>
+<div id="notice" class="notice" role="status" aria-live="polite">
+Prisijunkite su Rabby ir įveskite įdiegtos sutarties adresą.
+</div>
+<section class="panel workflow-panel" aria-labelledby="workflowTitle">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Nuo pirkimo iki pristatymo</p>
+<h2 id="workflowTitle">Užsakymo eiga</h2>
+</div>
+<p id="workflowStatus" class="workflow-status" aria-live="polite">Įkelkite sutartį, kad matytumėte eigą.</p>
+</div>
+<ol id="workflow" class="workflow" aria-label="Užsakymo būsenos">
+<li class="workflow-step" data-step="0">
+<span class="step-number">01</span>
+<span class="step-name">Sukurta</span>
+</li>
+<li class="workflow-step" data-step="1">
+<span class="step-number">02</span>
+<span class="step-name">Nupirkta</span>
+</li>
+<li class="workflow-step" data-step="2">
+<span class="step-number">03</span>
+<span class="step-name">Patvirtinta</span>
+</li>
+<li class="workflow-step" data-step="3">
+<span class="step-number">04</span>
+<span class="step-name">Pristatyta</span>
+</li>
+<li class="workflow-step" data-step="4">
+<span class="step-number">05</span>
+<span class="step-name">Gauta</span>
+</li>
+<li class="workflow-step" data-step="5">
+<span class="step-number">06</span>
+<span class="step-name">Užbaigta</span>
+</li>
+</ol>
+</section>
+<div class="dashboard-grid">
+<section id="order" class="panel order-panel" aria-labelledby="orderTitle">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Sutarties duomenys</p>
+<h2 id="orderTitle">Užsakymo informacija</h2>
+</div>
+<button id="refreshButton" class="button button-secondary" disabled>Atnaujinti</button>
+</div>
+<div class="order-grid">
+<div class="data-card product-card">
+<span class="label">Prekė</span>
+<strong id="productValue">—</strong>
+</div>
+<div class="data-card price-card">
+<span class="label">Kaina</span>
+<strong id="priceValue">—</strong>
+</div>
+<div class="data-card state-card">
+<span class="label">Būsena</span>
+<strong id="stateValue">—</strong>
+</div>
+<div class="data-card balance-card">
+<span class="label">Sutarties likutis</span>
+<strong id="balanceValue">—</strong>
+</div>
+<div class="data-card">
+<span class="label">Pardavėjas</span>
+<strong id="sellerValue">—</strong>
+</div>
+<div class="data-card">
+<span class="label">Pirkėjas</span>
+<strong id="buyerValue">—</strong>
+</div>
+<div class="data-card">
+<span class="label">Kurjeris</span>
+<strong id="courierValue">—</strong>
+</div>
+<div class="data-card">
+<span class="label">Mokėjimas išmokėtas</span>
+<strong id="releasedValue">—</strong>
+</div>
+</div>
+</section>
+<section id="actions-panel" class="panel actions-panel" aria-labelledby="actionsTitle">
+<div class="actions-heading">
+<span class="action-heading-icon" aria-hidden="true">↗</span>
+<div>
+<p class="eyebrow">Pagal prisijungusią paskyrą</p>
+<h2 id="actionsTitle">Kitas veiksmas</h2>
+</div>
+</div>
+<div id="actions" class="actions-list">
+<p class="muted">Prisijunkite ir įkelkite sutartį, kad matytumėte galimus veiksmus.</p>
+</div>
+<p class="actions-hint">Kiekvieną transakciją patvirtinkite piniginėje.</p>
+</section>
+</div>
+<footer>
+<span class="footer-mark" aria-hidden="true">Ξ</span>
+<span>Veiksmai ir teisės tikrinami išmaniojoje sutartyje. Puslapis skirtas vietiniam Hardhat tinklui.</span>
+</footer>
+</main>
+<script src="../node_modules/ethers/dist/ethers.umd.min.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
