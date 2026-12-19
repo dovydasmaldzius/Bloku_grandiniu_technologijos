@@ -1,30 +1,42 @@
 # Bloku_grandiniu_technologijos
 
-Darbo tikslas:
+Darbo tikslas: išmanioji sutartis, ją valdanti DApp (Užduotyje pasiūlytam prekių pirkimo bei pristatymo modeliui).
 
 Naudoti DI įrankiai: ChatGPT, Google GEMINI, COPILOT.
 
 Programos paleidimo instrukcija:
 
-v0.1:
+v0.1: terminale (sistemos aplanke) įrašoma npm.cmd test bei peržiūrimi atlikti testai.
 
-v0.2: trijuose terminaluose viena po kitos įrašomos šios komandos: Pirmajame terminale npm.cmd run node, antrajame terminale npm.cmd run deploy, trečiajame terminale python -m http.server 8000, tada atsidaroma naršyklė (siūloma "Google Chrome" arba "Microsoft Edge") ir įrašoma http://localhost:8000/frontend/
+v0.2: trijuose terminaluose viena po kitos įrašomos šios komandos: Pirmajame terminale npm.cmd run node, antrajame terminale npm.cmd run deploy, trečiajame terminale python -m http.server 8000, tada atsidaroma naršyklė (siūloma "Google Chrome" arba "Microsoft Edge") ir įrašoma http://localhost:8000/frontend/ .
 
-v0.3: 
+v0.3: terminale (sistemos aplanke) įrašoma npm.cmd test arba, jei norima peržiūrėti tik DI pridėtus programos testus, įrašoma: 
 
-V0.1 užduotis: Tikslas: 
+.\node_modules\.bin\hardhat.cmd test .\test\TradeContract.v03.test.js .
+
+Papildoma užduotis () .
+
+Papildoma užduotis (naudotojo sąsają) .
+
+
+
+V0.1 užduotis: Tikslas: Išmaniosios sutarties kūrimas.
+
+Sukurti failai: TradeContract.sol, deploy.js, hardhat.config.js, package.json, TradeContract.test.js (kiti failai buvo automatiškai sugeneruoti).
+
+Kokie išmaniosios sutarties eigos veikimo testai buvo atliekami: 
 
 <img width="570" height="282" alt="image" src="https://github.com/user-attachments/assets/4145dc91-6eba-457a-8cda-1d66316dd652" />
 
-Sukurti failai: (kiti failai buvo automatiškai sugeneruoti).
 
-v0.2 užduotis: Tikslas: 
+
+v0.2 užduotis: Tikslas: DApp (naudotojo sąsaja, per kurią visi trys dalyviai gali naudotis įdiegta sutartimi)
 
 Pastaba: prie DApp buvo jungiamasi per Rabby naršyklės piniginę, o ne per MetaMask.
 
 Sukurti papildomi failai: app.js, index.html, style.css.
 
-Transakcijos eiga (pagal užduotį):
+Transakcijos dalyviai:
 
 Pardavėjas: Account #0 ( - Rabby paskyroje pažymėtas kaip Private key 2).
 Kurjeris: Account #2 ( - Rabby paskyroje pažymėtas kaip Private key 4).
@@ -40,15 +52,19 @@ Pastaba: siekiant užkirsti kelią nonce nesutapimui kartais Rabby nustatymuose 
 
 <img width="472" height="180" alt="image" src="https://github.com/user-attachments/assets/d98233ff-0af7-410b-b255-99389a4409a9" />
 
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 Vykdymo eiga:
 
+-----------------------------------------------------------
 -----------------------------------------------------------
 
 Į DApp įkeliamas sutarties adresas bei spaudžiama "Įkelti".
 
 <img width="1071" height="622" alt="image" src="https://github.com/user-attachments/assets/f7adc6f6-1404-4e6b-88b7-bba133c94561" />
 
+-----------------------------------------------------------
 -----------------------------------------------------------
 
 1) Prie Rabby prisijungia pirkėjas (Account #3), spaudžia "pirkti", patvirtinęs užsakymą gali jį atšaukti:
@@ -58,11 +74,13 @@ Vykdymo eiga:
 <img width="1028" height="167" alt="image" src="https://github.com/user-attachments/assets/500b07aa-608a-445f-806e-1a062d4bde6e" />
 
 -----------------------------------------------------------
+-----------------------------------------------------------
 
 2) Prie Rabby prisijungia pardavėjas (Account #0), spaudžia "patvirtinti".
    
 <img width="1020" height="150" alt="image" src="https://github.com/user-attachments/assets/862ae143-5dcc-4f40-bb25-b005ae4d1aaf" />
 
+-----------------------------------------------------------
 -----------------------------------------------------------
 
 3) Patvirtinus pardavėjas (Account #0) įveda kurjerio adresą (ne privatų raktą) bei spaudžia "Paskirti".
@@ -72,11 +90,13 @@ Vykdymo eiga:
 <img width="1032" height="485" alt="image" src="https://github.com/user-attachments/assets/392b50ec-dd2b-40df-948b-0b0cf3d1c7d9" />
 
 -----------------------------------------------------------
+-----------------------------------------------------------
 
 4) Prie Rabby prisijungia kurjeris (Account #2), spaudžia mygtuką "Pažymėti pristatymą".
 
 <img width="1031" height="160" alt="image" src="https://github.com/user-attachments/assets/91b1ccc8-25d1-46ff-b85a-a1f9dfd6316d" />
 
+-----------------------------------------------------------
 -----------------------------------------------------------
 
 5) Prie Rabby prisijungia pirkėjas (Account #3), spaudžia "Patvirtinti gavimą".
@@ -84,11 +104,13 @@ Vykdymo eiga:
 <img width="1022" height="160" alt="image" src="https://github.com/user-attachments/assets/a9842c4c-4882-4d17-a182-f2b24c90cead" />
 
 -----------------------------------------------------------
+-----------------------------------------------------------
 
 6) Prie Rabby prisijungia pardavėjas (Account #0), spaudžia "Atsiimti".
 
 <img width="1032" height="155" alt="image" src="https://github.com/user-attachments/assets/fe5ae11c-7b35-4df5-bc1b-7d551334449f" />
 
+-----------------------------------------------------------
 -----------------------------------------------------------
 
 7) Galutinė transakcijos būsena:
@@ -96,15 +118,22 @@ Vykdymo eiga:
 <img width="1087" height="620" alt="image" src="https://github.com/user-attachments/assets/d00908ef-d316-48ce-b70e-81b53ee347bd" />
 
 -----------------------------------------------------------
-
-
-
+-----------------------------------------------------------
 
 v0.2 užduoties naudotojo sąsajos prototipas:
 
 <img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
 
-v0.3:
+
+
+
+v0.3: esamos užduoties tobulinimas su DI įrankiu COPILOT
+
+Sukurtas papildomas failas Trade.Contract.v03.test.js
+
+Tobulinimo kryptys: pridėti papildomi testai
+
+<img width="703" height="440" alt="image" src="https://github.com/user-attachments/assets/7f866922-b852-4e41-8b29-5b656caf7297" />
 
 Papildoma užduotis ():
 
