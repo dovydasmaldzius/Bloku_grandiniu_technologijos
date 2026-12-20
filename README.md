@@ -4,6 +4,9 @@ Darbo tikslas: išmanioji sutartis, ją valdanti DApp (Užduotyje pasiūlytam pr
 
 Naudoti DI įrankiai: ChatGPT, Google GEMINI, COPILOT.
 
+-----------------------------------------------------------
+-----------------------------------------------------------
+
 Programos paleidimo instrukcija:
 
 v0.1: terminale (sistemos aplanke) įrašoma npm.cmd test bei peržiūrimi atlikti testai.
@@ -131,7 +134,7 @@ v0.3: esamos užduoties tobulinimas su DI įrankiu COPILOT
 
 Sukurtas papildomas failas Trade.Contract.v03.test.js
 
-Tobulinimo kryptys: pridėti papildomi testai
+Tobulinimo kryptys: pridėti papildomi testai.
 
 <img width="703" height="440" alt="image" src="https://github.com/user-attachments/assets/7f866922-b852-4e41-8b29-5b656caf7297" />
 
@@ -143,6 +146,9 @@ Papildoma užduotis (Naudotojo sąsajos tobulinimas):
 Ankstesnis naudotojo sąsajos prototipas:
 
 <img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 Patobulintas prototipas:
 
@@ -156,6 +162,9 @@ Patobulintas prototipas:
 <img width="797" height="760" alt="image" src="https://github.com/user-attachments/assets/af02953e-5188-4823-bc6f-30554a6656ba" />
 
 Kas buvo patobulinta: pridėtas užsakymo eigos stebėjimas; pridėti papildomi meniu mygtukai; pagerintas sąsajos dizainas; pridėtas ekrano prisitaikymas prie įvairių kintamų dydžių.
+
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 Papildoma užduotis (DApp viešajame Ethereum tinkle).
 
