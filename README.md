@@ -14,9 +14,7 @@ v0.3: terminale (sistemos aplanke) įrašoma npm.cmd test arba, jei norima perž
 
 .\node_modules\.bin\hardhat.cmd test .\test\TradeContract.v03.test.js .
 
-Papildoma užduotis () .
-
-Papildoma užduotis (naudotojo sąsają) .
+Papildoma užduotis (Išmaniosios sutarties paleidimas Sepolia tinkle): .
 
 
 
@@ -135,6 +133,22 @@ Tobulinimo kryptys: pridėti papildomi testai
 
 <img width="703" height="440" alt="image" src="https://github.com/user-attachments/assets/7f866922-b852-4e41-8b29-5b656caf7297" />
 
-Papildoma užduotis ():
+Papildoma užduotis (Naudotojo sąsajos tobulinimas):
 
-Reikiamos komandos terminale: .\node_modules\.bin\hardhat.cmd compile; 
+Ankstesnis naudotojo sąsajos prototipas:
+
+<img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
+
+Patobulintas prototipas:
+
+<img width="1227" height="805" alt="image" src="https://github.com/user-attachments/assets/b1c5f16d-f0f2-45e9-a68f-7f35c0c568e7" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+<img width="807" height="771" alt="image" src="https://github.com/user-attachments/assets/ee456866-0ad1-46f3-b851-65c9619e4bcd" />
+
+<img width="797" height="760" alt="image" src="https://github.com/user-attachments/assets/af02953e-5188-4823-bc6f-30554a6656ba" />
+
+Kas buvo patobulinta: pridėtas užsakymo eigos stebėjimas; pridėti papildomi meniu mygtukai; pagerintas sąsajos dizainas; pridėtas ekrano prisitaikymas prie įvairių kintamų dydžių.
+
