@@ -188,9 +188,3 @@ Veikimo principas po sutarties įdiegimo - tokia pati veiksmų seka kaip ir v0.2
 -----------------------------------------------------------
 
 <img width="1008" height="817" alt="image" src="https://github.com/user-attachments/assets/5672d7ee-56cd-40e8-9faa-27f1e2d85444" />
-
------------------------------------------------------------
------------------------------------------------------------
-
-<img width="1868" height="806" alt="image" src="https://github.com/user-attachments/assets/fbc35722-6a63-4dcd-b2b2-5f6a97764e13" />
-
