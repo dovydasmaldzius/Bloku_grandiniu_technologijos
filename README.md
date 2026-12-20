@@ -30,6 +30,12 @@ Kokie išmaniosios sutarties eigos veikimo testai buvo atliekami:
 
 <img width="570" height="282" alt="image" src="https://github.com/user-attachments/assets/4145dc91-6eba-457a-8cda-1d66316dd652" />
 
+Sekų diagrama (prekių pirkimo ir pristatymo scenarijaus dalyvių sąveika):
+
+<img width="490" height="655" alt="image" src="https://github.com/user-attachments/assets/ad9436e3-b3a1-4d09-b9b3-ff246a81814d" />
+
+Pastaba: šį modelį pagal nurodytą aprašą sukūrė DI įrankis "GEMINI".
+
 -----------------------------------------------------------
 -----------------------------------------------------------
 
