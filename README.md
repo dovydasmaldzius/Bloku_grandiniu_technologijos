@@ -14,7 +14,7 @@ v0.3: terminale (sistemos aplanke) įrašoma npm.cmd test arba, jei norima perž
 
 .\node_modules\.bin\hardhat.cmd test .\test\TradeContract.v03.test.js .
 
-Papildoma užduotis (Išmaniosios sutarties paleidimas Sepolia tinkle): .
+Papildoma užduotis (Išmaniosios sutarties paleidimas Sepolia tinkle): naršyklėje įrašoma: http://localhost:8000/frontend/deploy-sepolia.html.
 
 -----------------------------------------------------------
 -----------------------------------------------------------
@@ -156,4 +156,32 @@ Patobulintas prototipas:
 <img width="797" height="760" alt="image" src="https://github.com/user-attachments/assets/af02953e-5188-4823-bc6f-30554a6656ba" />
 
 Kas buvo patobulinta: pridėtas užsakymo eigos stebėjimas; pridėti papildomi meniu mygtukai; pagerintas sąsajos dizainas; pridėtas ekrano prisitaikymas prie įvairių kintamų dydžių.
+
+Papildoma užduotis (DApp viešajame Ethereum tinkle).
+
+Pasirinktas viešasis Ethereum testinis tinklas: Ethereum Sepolia (CHAIN IN: 11155111).
+
+Veikimo principas po sutarties įdiegimo - tokia pati veiksmų seka kaip ir v0.2 užduotyje.
+
+<img width="1033" height="567" alt="image" src="https://github.com/user-attachments/assets/d579a5fc-3f6b-4e15-bdff-08ffee35fc19" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+<img width="1031" height="575" alt="image" src="https://github.com/user-attachments/assets/2534e60e-2773-4ef8-be80-53cdb6e57871" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+<img width="1032" height="783" alt="image" src="https://github.com/user-attachments/assets/eb2a05ad-ed01-4602-b0ce-e9a581a740a8" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+<img width="1008" height="817" alt="image" src="https://github.com/user-attachments/assets/5672d7ee-56cd-40e8-9faa-27f1e2d85444" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+<img width="1868" height="806" alt="image" src="https://github.com/user-attachments/assets/fbc35722-6a63-4dcd-b2b2-5f6a97764e13" />
 
