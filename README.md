@@ -149,6 +149,8 @@ Tobulinimo kryptys: pridėti papildomi testai.
 
 Papildoma užduotis (Naudotojo sąsajos tobulinimas):
 
+Naujų failų nebuvo sukurta, buvo tobulinti ankstesni v0.2 užduoties frontend faiai: app.js, index.html, style.css.
+
 Ankstesnis naudotojo sąsajos prototipas:
 
 <img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
@@ -173,6 +175,8 @@ Kas buvo patobulinta: pridėtas užsakymo eigos stebėjimas; pridėti papildomi 
 -----------------------------------------------------------
 
 Papildoma užduotis (DApp viešajame Ethereum tinkle).
+
+Sukurti papildomi failai: deploy-sepolia.js; sepolia-app.js; sepolia.html.
 
 Pasirinktas viešasis Ethereum testinis tinklas: Ethereum Sepolia (CHAIN IN: 11155111).
 
