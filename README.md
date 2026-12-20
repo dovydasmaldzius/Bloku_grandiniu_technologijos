@@ -80,6 +80,9 @@ Vykdymo eiga:
  
 <img width="1027" height="157" alt="image" src="https://github.com/user-attachments/assets/7d914c93-165c-411c-8b07-53ba04a81b2b" />
 
+-----------------------------------------------------------
+-----------------------------------------------------------
+
 <img width="1028" height="167" alt="image" src="https://github.com/user-attachments/assets/500b07aa-608a-445f-806e-1a062d4bde6e" />
 
 -----------------------------------------------------------
@@ -95,8 +98,6 @@ Vykdymo eiga:
 3) Patvirtinus pardavėjas (Account #0) įveda kurjerio adresą (ne privatų raktą) bei spaudžia "Paskirti".
 
 <img width="1020" height="155" alt="image" src="https://github.com/user-attachments/assets/2e45e1a6-b6e4-4757-b635-6bf915e93d68" /> 
-
-<img width="1032" height="485" alt="image" src="https://github.com/user-attachments/assets/392b50ec-dd2b-40df-948b-0b0cf3d1c7d9" />
 
 -----------------------------------------------------------
 -----------------------------------------------------------
