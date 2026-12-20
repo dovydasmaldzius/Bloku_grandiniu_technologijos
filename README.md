@@ -61,6 +61,10 @@ Pastaba: siekiant užkirsti kelią nonce nesutapimui kartais Rabby nustatymuose 
 
 <img width="472" height="180" alt="image" src="https://github.com/user-attachments/assets/d98233ff-0af7-410b-b255-99389a4409a9" />
 
+Kas būna, jei pagal veiksmų eiliškumą prisijungia netinkamas vartotojas (pavyzdžiui, pradžioje, kai norima įsigyti prekę, jungiasi pardavėjas vietoje pirkėjo):
+
+<img width="370" height="371" alt="image" src="https://github.com/user-attachments/assets/59939d03-89c8-4c4d-a13d-476bbc91401c" />
+
 -----------------------------------------------------------
 -----------------------------------------------------------
 
