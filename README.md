@@ -16,7 +16,8 @@ v0.3: terminale (sistemos aplanke) įrašoma npm.cmd test arba, jei norima perž
 
 Papildoma užduotis (Išmaniosios sutarties paleidimas Sepolia tinkle): .
 
-
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 V0.1 užduotis: Tikslas: Išmaniosios sutarties kūrimas.
 
@@ -26,7 +27,8 @@ Kokie išmaniosios sutarties eigos veikimo testai buvo atliekami:
 
 <img width="570" height="282" alt="image" src="https://github.com/user-attachments/assets/4145dc91-6eba-457a-8cda-1d66316dd652" />
 
-
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 v0.2 užduotis: Tikslas: DApp (naudotojo sąsaja, per kurią visi trys dalyviai gali naudotis įdiegta sutartimi)
 
@@ -122,8 +124,8 @@ v0.2 užduoties naudotojo sąsajos prototipas:
 
 <img width="1886" height="847" alt="image" src="https://github.com/user-attachments/assets/d45e1fc3-dbd1-4b68-a968-7f75fd7a2a38" />
 
-
-
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 v0.3: esamos užduoties tobulinimas su DI įrankiu COPILOT
 
@@ -132,6 +134,9 @@ Sukurtas papildomas failas Trade.Contract.v03.test.js
 Tobulinimo kryptys: pridėti papildomi testai
 
 <img width="703" height="440" alt="image" src="https://github.com/user-attachments/assets/7f866922-b852-4e41-8b29-5b656caf7297" />
+
+-----------------------------------------------------------
+-----------------------------------------------------------
 
 Papildoma užduotis (Naudotojo sąsajos tobulinimas):
 
